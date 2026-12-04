@@ -1,0 +1,189 @@
+{
+  "devices": [
+    {
+      "id": "ultra",
+      "wire": "legacy",
+      "channel": "water",
+      "idle": [
+        42,
+        48,
+        1,
+        1
+      ],
+      "fields": "液位下上界、测点号、标定号",
+      "writable": false,
+      "clockOffset": 65523,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "float",
+      "wire": "modern",
+      "channel": "water",
+      "idle": [
+        46,
+        51,
+        2,
+        2
+      ],
+      "fields": "液位下上界、测点号、标定号",
+      "writable": false,
+      "clockOffset": 65528,
+      "clockErrorSeconds": 3
+    },
+    {
+      "id": "board",
+      "wire": "legacy",
+      "channel": "image",
+      "idle": [
+        17,
+        1,
+        0,
+        624
+      ],
+      "fields": "内容码、朝向、是否可读、写入号",
+      "writable": true,
+      "clockOffset": 65533,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "readback",
+      "wire": "modern",
+      "channel": "read",
+      "idle": [
+        17,
+        1,
+        2,
+        624
+      ],
+      "fields": "看见的内容码、朝向、视点、写入号",
+      "writable": false,
+      "clockOffset": 2,
+      "clockErrorSeconds": 3
+    }
+  ],
+  "routes": {
+    "car-east": [
+      [
+        "e",
+        "low",
+        22
+      ],
+      [
+        "low",
+        "turn",
+        26
+      ]
+    ],
+    "car-west": [
+      [
+        "w",
+        "low",
+        18
+      ],
+      [
+        "low",
+        "turn",
+        26
+      ]
+    ],
+    "walk": [
+      [
+        "e",
+        "ledge",
+        15
+      ],
+      [
+        "ledge",
+        "w",
+        30
+      ]
+    ]
+  },
+  "surface": {
+    "e": [
+      69,
+      72
+    ],
+    "w": [
+      62,
+      65
+    ],
+    "low": [
+      30,
+      35
+    ],
+    "turn": [
+      53,
+      55
+    ],
+    "ledge": [
+      65,
+      68
+    ]
+  },
+  "maximumDepth": {
+    "car": 12,
+    "walker": 4
+  },
+  "spareMoveSeconds": [
+    11,
+    21
+  ],
+  "viewPoints": {
+    "east": [
+      1,
+      2
+    ],
+    "west": [
+      2,
+      3
+    ]
+  },
+  "calibrations": {
+    "1": {
+      "offset": [
+        -2,
+        2
+      ]
+    },
+    "2": {
+      "offset": [
+        -4,
+        1
+      ]
+    }
+  },
+  "waterRidges": [
+    [
+      "e",
+      "low",
+      4
+    ],
+    [
+      "w",
+      "low",
+      7
+    ],
+    [
+      "low",
+      "turn",
+      2
+    ]
+  ],
+  "messageCodes": {
+    "17": "东口车辆至掉头台",
+    "21": "西口车辆至掉头台",
+    "22": "两端行人走高侧道",
+    "23": "东口仅人行"
+  },
+  "pump": [
+    {
+      "at": 19,
+      "state": "on"
+    },
+    {
+      "at": 67,
+      "state": "off"
+    }
+  ]
+}

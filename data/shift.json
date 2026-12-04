@@ -1,0 +1,200 @@
+{
+  "observations": [
+    {
+      "device": "ultra",
+      "sequence": 1,
+      "referenceAt": 0,
+      "receivedAt": 1,
+      "boot": 1,
+      "tick": 65523,
+      "channel": "water",
+      "values": [
+        39,
+        42,
+        1,
+        1
+      ]
+    },
+    {
+      "device": "board",
+      "sequence": 1,
+      "referenceAt": 8,
+      "receivedAt": 9,
+      "boot": 1,
+      "tick": 5,
+      "channel": "image",
+      "values": [
+        17,
+        1,
+        0,
+        624
+      ]
+    },
+    {
+      "device": "readback",
+      "sequence": 1,
+      "referenceAt": 13,
+      "receivedAt": 14,
+      "boot": 1,
+      "tick": 15,
+      "channel": "read",
+      "values": [
+        17,
+        1,
+        2,
+        624
+      ]
+    },
+    {
+      "device": "float",
+      "sequence": 1,
+      "referenceAt": 19,
+      "receivedAt": 20,
+      "boot": 1,
+      "tick": 11,
+      "channel": "water",
+      "values": [
+        46,
+        51,
+        2,
+        2
+      ]
+    },
+    {
+      "device": "ultra",
+      "sequence": 2,
+      "referenceAt": 29,
+      "receivedAt": 31,
+      "boot": 1,
+      "tick": 16,
+      "channel": "water",
+      "values": [
+        39,
+        47,
+        1,
+        1
+      ]
+    },
+    {
+      "device": "float",
+      "sequence": 2,
+      "referenceAt": 39,
+      "receivedAt": 41,
+      "boot": 1,
+      "tick": 31,
+      "channel": "water",
+      "values": [
+        41,
+        50,
+        2,
+        2
+      ]
+    },
+    {
+      "device": "board",
+      "sequence": 2,
+      "referenceAt": 45,
+      "receivedAt": 47,
+      "boot": 1,
+      "tick": 42,
+      "channel": "image",
+      "values": [
+        21,
+        2,
+        0,
+        625
+      ]
+    },
+    {
+      "device": "readback",
+      "sequence": 2,
+      "referenceAt": 53,
+      "receivedAt": 55,
+      "boot": 1,
+      "tick": 55,
+      "channel": "read",
+      "values": [
+        17,
+        1,
+        2,
+        624
+      ]
+    },
+    {
+      "device": "ultra",
+      "sequence": 2,
+      "referenceAt": 70,
+      "receivedAt": 70,
+      "boot": 2,
+      "tick": 11,
+      "channel": "water",
+      "values": [
+        32,
+        36,
+        1,
+        2
+      ]
+    },
+    {
+      "device": "readback",
+      "sequence": 3,
+      "referenceAt": 81,
+      "receivedAt": 81,
+      "boot": 1,
+      "tick": 83,
+      "channel": "read",
+      "values": [
+        21,
+        2,
+        3,
+        625
+      ]
+    },
+    {
+      "device": "board",
+      "sequence": 1,
+      "referenceAt": 8,
+      "receivedAt": 88,
+      "boot": 1,
+      "tick": 5,
+      "channel": "image",
+      "values": [
+        17,
+        1,
+        0,
+        624
+      ],
+      "relay": "standby"
+    }
+  ],
+  "requests": [
+    {
+      "id": "east-car",
+      "at": 13,
+      "route": "car-east",
+      "expiry": 41,
+      "message": 17
+    },
+    {
+      "id": "walk",
+      "at": 20,
+      "route": "walk",
+      "expiry": 62,
+      "message": 22
+    },
+    {
+      "id": "west-car",
+      "at": 37,
+      "route": "car-west",
+      "expiry": 83,
+      "message": 21
+    },
+    {
+      "id": "new-direction",
+      "at": 69,
+      "route": "car-east",
+      "expiry": 115,
+      "message": 23
+    }
+  ]
+}
