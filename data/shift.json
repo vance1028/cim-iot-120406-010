@@ -9,8 +9,8 @@
       "tick": 65523,
       "channel": "water",
       "values": [
-        39,
-        42,
+        32,
+        35,
         1,
         1
       ]
@@ -147,6 +147,21 @@
         32,
         36,
         1,
+        2
+      ]
+    },
+    {
+      "device": "float",
+      "sequence": 3,
+      "referenceAt": 74,
+      "receivedAt": 74,
+      "boot": 1,
+      "tick": 66,
+      "channel": "water",
+      "values": [
+        32,
+        34,
+        2,
         2
       ]
     },

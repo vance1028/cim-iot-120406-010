@@ -203,6 +203,34 @@
       "maxDepthCm": 3
     }
   ],
+  "shiftForecasts": [
+    {
+      "issuedAt": 4,
+      "through": 90,
+      "areas": [
+        "e",
+        "low",
+        "turn"
+      ],
+      "predictedLevelCm": [
+        30,
+        35
+      ]
+    },
+    {
+      "issuedAt": 19,
+      "through": 105,
+      "areas": [
+        "w",
+        "low",
+        "turn"
+      ],
+      "predictedLevelCm": [
+        38,
+        51
+      ]
+    }
+  ],
   "waterRidges": [
     [
       "e",
