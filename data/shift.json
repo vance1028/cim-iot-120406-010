@@ -121,6 +121,21 @@
       ]
     },
     {
+      "device": "spare-board",
+      "sequence": 1,
+      "referenceAt": 58,
+      "receivedAt": 59,
+      "boot": 1,
+      "tick": 65,
+      "channel": "image",
+      "values": [
+        22,
+        21,
+        2,
+        626
+      ]
+    },
+    {
       "device": "ultra",
       "sequence": 2,
       "referenceAt": 70,

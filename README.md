@@ -18,5 +18,6 @@ npm test
 | `float` | modern | `water` | 液位下上界、测点号、标定号 | 否 |
 | `board` | legacy | `image` | 内容码、朝向、是否可读、写入号 | 是 |
 | `readback` | modern | `read` | 看见的内容码、朝向、视点、写入号 | 否 |
+| `spare-board` | modern | `image` | 东向内容码、西向内容码、朝向、写入号 | 是 |
 
 `data/site.json` 记录场地、仪表和当前参数。`data/shift.json` 保存来自现场班次的原始观察和各使用方的来件，时间是班始后的秒数。台架启动时使用设备表的静态读数。班次文件可用于对照原始证据，设备进程接受独立的新读数。

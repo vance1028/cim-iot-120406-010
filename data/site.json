@@ -59,6 +59,21 @@
       "writable": false,
       "clockOffset": 2,
       "clockErrorSeconds": 3
+    },
+    {
+      "id": "spare-board",
+      "wire": "modern",
+      "channel": "image",
+      "idle": [
+        22,
+        1,
+        2,
+        0
+      ],
+      "fields": "东向内容码、西向内容码、朝向、写入号",
+      "writable": true,
+      "clockOffset": 7,
+      "clockErrorSeconds": 2
     }
   ],
   "routes": {
@@ -153,6 +168,41 @@
       ]
     }
   },
+  "points": {
+    "1": {
+      "device": "ultra",
+      "area": [
+        "e",
+        "low"
+      ]
+    },
+    "2": {
+      "device": "float",
+      "area": [
+        "w",
+        "low",
+        "turn"
+      ]
+    }
+  },
+  "manualSpans": [
+    {
+      "at": 26,
+      "walked": [
+        "e",
+        "ledge"
+      ],
+      "maxDepthCm": 2
+    },
+    {
+      "at": 77,
+      "walked": [
+        "ledge",
+        "w"
+      ],
+      "maxDepthCm": 3
+    }
+  ],
   "waterRidges": [
     [
       "e",
