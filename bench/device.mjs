@@ -73,7 +73,10 @@ function deviceState(device) {
 
 export function startDevice(device, port = 0) {
   const handle = deviceState(device)
+  const sockets = new Set()
   const server = createServer(socket => {
+    sockets.add(socket)
+    socket.on('close', () => sockets.delete(socket))
     let pending = Buffer.alloc(0)
     socket.on('error', () => socket.destroy())
     socket.on('data', chunk => {
@@ -97,6 +100,11 @@ export function startDevice(device, port = 0) {
       }
     })
   })
+  // 断线演练时需要显式断开既有连接；普通 close 只停止接受新连接。
+  server.dropConnections = () => {
+    for (const socket of sockets) socket.destroy()
+    sockets.clear()
+  }
   return new Promise((resolve, reject) => {
     server.once('error', reject)
     server.listen(port, '127.0.0.1', () => resolve(server))

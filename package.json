@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "device": "node bench/device.mjs",
+    "duty": "node src/main.mjs",
     "test": "node --test"
   },
   "engines": {
